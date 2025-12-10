@@ -1,0 +1,40 @@
+{
+  "steps": [
+    {
+      "title": "Discover",
+      "week": "Week 1",
+      "description": "audit, benchmarks, voice workshop",
+      "details": [
+        "Comprehensive social media audit",
+        "Competitor analysis & benchmarks",
+        "Brand voice & messaging workshop",
+        "Goal setting & KPI definition"
+      ],
+      "icon": "🔍"
+    },
+    {
+      "title": "Deploy",
+      "week": "Week 2",
+      "description": "calendar, creatives, automations live",
+      "details": [
+        "Content calendar development",
+        "Visual asset creation",
+        "Automation setup & testing",
+        "Campaign launch preparation"
+      ],
+      "icon": "⚡"
+    },
+    {
+      "title": "Dominate",
+      "week": "Ongoing",
+      "description": "weekly data loops, A/B tests, scaling",
+      "details": [
+        "Weekly performance analysis",
+        "A/B testing & optimization",
+        "Scaling successful campaigns",
+        "Continuous strategy refinement"
+      ],
+      "icon": "🏆"
+    }
+  ]
+}

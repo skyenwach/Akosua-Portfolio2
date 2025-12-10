@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olukoju BestChoice – Social Media Strategist</title>
+    <meta name="description" content="I turn scrolls into sales. Social media strategist with 9 brands managed and proven results.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Satoshi:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0B1F3B',
+                        secondary: '#2C5282',
+                        accent: '#F7B801',
+                        light: {
+                            bg: '#F8F9FA',
+                            text: '#111827',
+                        },
+                        dark: {
+                            bg: '#0A0A0A',
+                            text: '#F8F9FA',
+                        },
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'satoshi': ['Satoshi', 'sans-serif'],
+                    },
+                },
+            },
+            darkMode: 'class',
+        }
+    </script>
+    
+    <style>
+        .glass {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.3);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 0.5rem;
+        }
+        
+        .glass-card {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.5);
+            border: 1px solid rgba(0, 0, 0, 0.15);
+            border-radius: 0.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .dark .glass {
+            background: rgba(0, 0, 0, 0.3);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        .dark .glass-card {
+            background: rgba(0, 0, 0, 0.5);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        .parallax-bg {
+            will-change: transform;
+            transform: translate3d(0, 0, 0);
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        @media (prefers-reduced-motion: reduce) {
+            .parallax-bg {
+                transform: none !important;
+            }
+            html {
+                scroll-behavior: auto;
+            }
+        }
+    </style>
+</head>
+<body class="font-satoshi bg-light-bg text-light-text dark:bg-dark-bg dark:text-dark-text transition-colors duration-300">
+    
+    <!-- Motion Toggle -->
+    <button id="motionToggle" class="fixed bottom-6 left-6 z-50 p-3 rounded-full glass-card hover:shadow-lg transition-all duration-300" aria-label="Toggle animations">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h8m-9-9h10a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2z"/>
+        </svg>
+    </button>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="parallax-bg w-full h-[120%] bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+            </div>
+            <div class="absolute inset-0 bg-primary opacity-45"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <h1 class="font-poppins font-bold text-5xl md:text-7xl text-white mb-6 animate-fade-in">
+                I turn scrolls into sales.
+            </h1>
+            
+            <div class="text-xl md:text-2xl text-white/90 mb-8">
+                <p class="mb-2">
+                    <span class="font-semibold">Olukoju BestChoice</span>
+                </p>
+                <p class="mb-2">Social Media Strategist</p>
+                <p class="mb-2">Mass-Comm BSc</p>
+                <p>9 Brands, 1 Calendar</p>
+            </div>
+
+            <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" class="inline-flex items-center px-8 py-4 bg-accent text-primary font-poppins font-semibold rounded-full hover:shadow-lg hover:shadow-yellow-500/20 transform hover:scale-105 transition-all duration-300">
+                Let's talk growth
+                <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-white/70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="relative">
+                        <div class="glass-card p-2 rounded-lg">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Olukoju BestChoice" class="w-full max-w-md mx-auto rounded-lg shadow-lg">
+                        </div>
+                        <div class="absolute -top-4 -right-4 w-24 h-24 bg-accent/20 rounded-full blur-xl"></div>
+                        <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-secondary/20 rounded-full blur-xl"></div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="font-poppins font-bold text-4xl md:text-5xl mb-6 text-primary dark:text-white">
+                        Clarity, creativity, consistency—on every feed.
+                    </h2>
+                    
+                    <p class="text-lg md:text-xl leading-relaxed mb-8 text-gray-700 dark:text-gray-300">
+                        I build social machines that run while you sleep… stay focused on the bigger picture.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4">
+                        <div class="glass-card px-4 py-2 rounded-full">
+                            <span class="text-sm font-medium">9 Active Accounts</span>
+                        </div>
+                        <div class="glass-card px-4 py-2 rounded-full">
+                            <span class="text-sm font-medium">24/7 Automation</span>
+                        </div>
+                        <div class="glass-card px-4 py-2 rounded-full">
+                            <span class="text-sm font-medium">Proven Results</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Competencies -->
+    <section class="py-20 px-4 bg-gray-50 dark:bg-gray-900">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-poppins font-bold text-4xl md:text-5xl text-center mb-16">
+                Core Competencies
+            </h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h3 class="font-poppins font-semibold text-xl mb-4 text-primary dark:text-white">
+                        Paid Social & Campaign Management
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                        Strategic ad campaigns that maximize ROI and reach target audiences effectively.
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl mb-4">📅</div>
+                    <h3 class="font-poppins font-semibold text-xl mb-4 text-primary dark:text-white">
+                        Content Strategy & Editorial Planning
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                        Data-driven content calendars that engage and convert followers into customers.
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl mb-4">💬</div>
+                    <h3 class="font-poppins font-semibold text-xl mb-4 text-primary dark:text-white">
+                        Brand Messaging & Audience Engagement
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                        Authentic brand voice that resonates with your target demographic.
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl mb-4">✍️</div>
+                    <h3 class="font-poppins font-semibold text-xl mb-4 text-primary dark:text-white">
+                        Creative Copywriting + Visual Storytelling
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                        Compelling narratives that capture attention and drive action.
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl mb-4">📈</div>
+                    <h3 class="font-poppins font-semibold text-xl mb-4 text-primary dark:text-white">
+                        Analytics & Performance Optimisation
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                        Continuous improvement through data analysis and A/B testing.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results -->
+    <section class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-poppins font-bold text-4xl md:text-5xl text-center mb-16">
+                Selected Results
+            </h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="glass-card p-8 text-center rounded-lg">
+                    <div class="text-4xl md:text-5xl font-poppins font-bold text-accent mb-2">
+                        9
+                    </div>
+                    <p class="text-sm md:text-base text-gray-600 dark:text-gray-300 leading-tight">
+                        Active accounts managed end-to-end
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 text-center rounded-lg">
+                    <div class="text-4xl md:text-5xl font-poppins font-bold text-accent mb-2">
+                        47%
+                    </div>
+                    <p class="text-sm md:text-base text-gray-600 dark:text-gray-300 leading-tight">
+                        Average increase in qualified reach
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 text-center rounded-lg">
+                    <div class="text-4xl md:text-5xl font-poppins font-bold text-accent mb-2">
+                        3.2×
+                    </div>
+                    <p class="text-sm md:text-base text-gray-600 dark:text-gray-300 leading-tight">
+                        ROAS across paid campaigns
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 text-center rounded-lg">
+                    <div class="text-4xl md:text-5xl font-poppins font-bold text-accent mb-2">
+                        0
+                    </div>
+                    <p class="text-sm md:text-base text-gray-600 dark:text-gray-300 leading-tight">
+                        Missed launch days in 24 months
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <p class="text-lg text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                    These results speak for themselves. Every metric represents real growth, 
+                    real engagement, and real revenue for brands just like yours.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="py-20 px-4 bg-gray-50 dark:bg-gray-900">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="glass-card p-12 rounded-lg">
+                <div class="mb-8">
+                    <svg class="w-12 h-12 text-accent mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z"/>
+                    </svg>
+                </div>
+
+                <blockquote class="text-xl md:text-2xl font-medium text-gray-800 dark:text-gray-200 mb-8 leading-relaxed">
+                    "BestChoice absolutely crushed it… set it and watch it soar."
+                </blockquote>
+
+                <cite class="block">
+                    <p class="font-semibold text-primary dark:text-white">
+                        — Adedoyin Omotara
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm">
+                        Founder & Coach
+                    </p>
+                </cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-poppins font-bold text-4xl md:text-5xl text-center mb-16">
+                Services
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="font-poppins font-semibold text-2xl mb-4 text-primary dark:text-white">
+                        Done-For-You Management
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                        Complete social media management from strategy to execution. I handle everything while you focus on your business.
+                    </p>
+                    
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Content creation & scheduling
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Community management
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Performance tracking
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Monthly reporting
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="font-poppins font-semibold text-2xl mb-4 text-primary dark:text-white">
+                        Launch Campaigns
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                        High-impact campaigns designed to generate buzz and drive conversions from day one.
+                    </p>
+                    
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Campaign strategy
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Creative development
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Ad optimization
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Launch support
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl mb-4">⚡</div>
+                    <h3 class="font-poppins font-semibold text-2xl mb-4 text-primary dark:text-white">
+                        Content Sprints
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                        Intensive content creation sessions to build your content library and maintain consistency.
+                    </p>
+                    
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            30-day content calendar
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Visual asset creation
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Copywriting
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Hashtag research
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl mb-4">🔍</div>
+                    <h3 class="font-poppins font-semibold text-2xl mb-4 text-primary dark:text-white">
+                        Ad Audit & Optimisation
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                        Deep dive into your current ad performance with actionable recommendations for improvement.
+                    </p>
+                    
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Performance analysis
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Audience insights
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Creative recommendations
+                        </li>
+                        <li class="flex items-center text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            ROI optimization
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="py-20 px-4 bg-gray-50 dark:bg-gray-900">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-poppins font-bold text-4xl md:text-5xl text-center mb-16">
+                My Process
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="text-4xl mr-4">🔍</div>
+                        <div>
+                            <h3 class="font-poppins font-bold text-2xl text-primary dark:text-white">
+                                Discover
+                            </h3>
+                            <p class="text-accent font-medium">Week 1</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 italic">
+                        audit, benchmarks, voice workshop
+                    </p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Comprehensive social media audit
+                        </li>
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Competitor analysis & benchmarks
+                        </li>
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Brand voice & messaging workshop
+                        </li>
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Goal setting & KPI definition
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="text-4xl mr-4">⚡</div>
+                        <div>
+                            <h3 class="font-poppins font-bold text-2xl text-primary dark:text-white">
+                                Deploy
+                            </h3>
+                            <p class="text-accent font-medium">Week 2</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 italic">
+                        calendar, creatives, automations live
+                    </p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Content calendar development
+                        </li>
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Visual asset creation
+                        </li>
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Automation setup & testing
+                        </li>
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Campaign launch preparation
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-8 rounded-lg hover:shadow-accent/20 hover:shadow-lg hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="text-4xl mr-4">🏆</div>
+                        <div>
+                            <h3 class="font-poppins font-bold text-2xl text-primary dark:text-white">
+                                Dominate
+                            </h3>
+                            <p class="text-accent font-medium">Ongoing</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 italic">
+                        weekly data loops, A/B tests, scaling
+                    </p>
+                    
+                    <ul class="space-y-3">
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Weekly performance analysis
+                        </li>
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            A/B testing & optimization
+                        </li>
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Scaling successful campaigns
+                        </li>
+                        <li class="flex items-start text-sm text-gray-600 dark:text-gray-300">
+                            <svg class="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Continuous strategy refinement
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <div class="glass-card p-8 rounded-lg max-w-3xl mx-auto">
+                    <h3 class="font-poppins font-bold text-2xl mb-4 text-primary dark:text-white">
+                        Ready to start?
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        This proven 3-step process has helped 9+ brands achieve sustainable social media growth. 
+                        Let's see what it can do for you.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="font-poppins font-bold text-4xl md:text-5xl mb-6 text-primary dark:text-white">
+                    Ready to hand over the hashtags?
+                </h2>
+                <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Book a free 20-minute strategy call… even if we never work together.
+                </p>
+            </div>
+
+            <div class="glass-card p-8 md:p-12 rounded-lg">
+                <form id="contactForm" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                                Name *
+                            </label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-accent focus:border-transparent" placeholder="Your full name">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                                Email *
+                            </label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-accent focus:border-transparent" placeholder="your@email.com">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="instagram" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                            Instagram handle *
+                        </label>
+                        <input type="text" id="instagram" name="instagram" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-accent focus:border-transparent" placeholder="@yourhandle">
+                    </div>
+
+                    <div>
+                        <label for="painPoint" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+                            Biggest pain-point *
+                        </label>
+                        <textarea id="painPoint" name="painPoint" required rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-accent focus:border-transparent resize-none" placeholder="What's your biggest social media challenge right now?"></textarea>
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="inline-flex items-center px-8 py-4 bg-accent text-primary font-poppins font-semibold rounded-full hover:shadow-lg hover:shadow-yellow-500/20 transform hover:scale-105 transition-all duration-300">
+                            Book My Free Call
+                        </button>
+                    </div>
+                </form>
+
+                <div id="successMessage" class="hidden text-center py-12">
+                    <div class="text-6xl mb-6">🎉</div>
+                    <h3 class="font-poppins font-bold text-2xl mb-4 text-primary dark:text-white">
+                        Message sent!
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Expect a reply within 24 hours. Check your email for next steps.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-8">
+                <p class="text-lg font-medium text-gray-800 dark:text-gray-200 mb-4">
+                    Clarity-driven socials for beauty, food, real-estate & personal brands.
+                </p>
+                
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-8 text-sm text-gray-600 dark:text-gray-400">
+                    <a href="tel:+2348117756100" class="hover:text-accent transition-colors">
+                        📞 +234 811 775 6100
+                    </a>
+                    <a href="mailto:sunshinesocialss@gmail.com" class="hover:text-accent transition-colors">
+                        ✉️ sunshinesocialss@gmail.com
+                    </a>
+                    <a href="https://instagram.com/thesunshinesocials" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">
+                        📷 @thesunshinesocials
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200 dark:border-gray-700 pt-8">
+                <div class="flex flex-col md:flex-row items-center justify-between">
+                    <p class="text-sm text-gray-500 dark:text-gray-400 text-center md:text-left mb-4 md:mb-0">
+                        © 2025 Olukoju BestChoice. All rights reserved.
+                    </p>
+                    
+                    <div class="flex space-x-6">
+                        <a href="https://instagram.com/thesunshinesocials" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-accent transition-colors" aria-label="Instagram">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 6.62 5.367 11.987 11.988 11.987c6.62 0 11.987-5.367 11.987-11.987C24.014 5.367 18.637.001 12.017.001zM8.449 16.988c-1.297 0-2.448-.49-3.323-1.297C4.198 14.895 3.708 13.744 3.708 12.447s.49-2.448 1.418-3.323c.875-.875 2.026-1.297 3.323-1.297s2.448.422 3.323 1.297c.928.875 1.418 2.026 1.418 3.323s-.49 2.448-1.418 3.244c-.875.807-2.026 1.297-3.323 1.297zm7.83-1.297c-.875.807-2.026 1.297-3.323 1.297s-2.448-.49-3.323-1.297c-.928-.875-1.418-2.026-1.418-3.323s.49-2.448 1.418-3.323c.875-.875 2.026-1.297 3.323-1.297s2.448.422 3.323 1.297c.928.875 1.418 2.026 1.418 3.323s-.49 2.448-1.418 3.244z"/>
+                            </svg>
+                        </a>
+                        
+                        <a href="mailto:sunshinesocialss@gmail.com" class="text-gray-500 hover:text-accent transition-colors" aria-label="Email">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Parallax effect
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallax = scrolled * 0.15;
+            const bgElement = document.querySelector('.parallax-bg');
+            if (bgElement) {
+                bgElement.style.transform = `translateY(${parallax}px)`;
+            }
+        });
+
+        // Dark mode toggle
+        const darkModeToggle = document.createElement('button');
+        darkModeToggle.innerHTML = '🌙';
+        darkModeToggle.className = 'fixed top-6 right-6 z-50 p-3 rounded-full glass-card hover:shadow-lg transition-all duration-300';
+        darkModeToggle.onclick = () => {
+            document.documentElement.classList.toggle('dark');
+            darkModeToggle.innerHTML = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+        };
+        document.body.appendChild(darkModeToggle);
+
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('contactForm').style.display = 'none';
+            document.getElementById('successMessage').classList.remove('hidden');
+        });
+
+        // Motion toggle
+        document.getElementById('motionToggle').addEventListener('click', () => {
+            document.documentElement.classList.toggle('no-parallax');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "services": [
+    {
+      "title": "Done-For-You Management",
+      "description": "Complete social media management from strategy to execution. I handle everything while you focus on your business.",
+      "features": [
+        "Content creation & scheduling",
+        "Community management",
+        "Performance tracking",
+        "Monthly reporting"
+      ],
+      "icon": "🎯"
+    },
+    {
+      "title": "Launch Campaigns",
+      "description": "High-impact campaigns designed to generate buzz and drive conversions from day one.",
+      "features": [
+        "Campaign strategy",
+        "Creative development",
+        "Ad optimization",
+        "Launch support"
+      ],
+      "icon": "🚀"
+    },
+    {
+      "title": "Content Sprints",
+      "description": "Intensive content creation sessions to build your content library and maintain consistency.",
+      "features": [
+        "30-day content calendar",
+        "Visual asset creation",
+        "Copywriting",
+        "Hashtag research"
+      ],
+      "icon": "⚡"
+    },
+    {
+      "title": "Ad Audit & Optimisation",
+      "description": "Deep dive into your current ad performance with actionable recommendations for improvement.",
+      "features": [
+        "Performance analysis",
+        "Audience insights",
+        "Creative recommendations",
+        "ROI optimization"
+      ],
+      "icon": "🔍"
+    }
+  ]
+}

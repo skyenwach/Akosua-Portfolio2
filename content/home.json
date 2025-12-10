@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "title": "I turn scrolls into sales.",
+    "subtitle": "Olukoju BestChoice | Social Media Strategist | Mass-Comm BSc | 9 Brands, 1 Calendar",
+    "cta_text": "Let's talk growth"
+  },
+  "about": {
+    "title": "Clarity, creativity, consistency—on every feed.",
+    "description": "I build social machines that run while you sleep… stay focused on the bigger picture."
+  },
+  "results": {
+    "stats": [
+      {
+        "label": "Active accounts managed end-to-end",
+        "value": 9,
+        "suffix": ""
+      },
+      {
+        "label": "Average increase in qualified reach",
+        "value": 47,
+        "suffix": "%"
+      },
+      {
+        "label": "ROAS across paid campaigns",
+        "value": 3.2,
+        "suffix": "×"
+      },
+      {
+        "label": "Missed launch days in 24 months",
+        "value": 0,
+        "suffix": ""
+      }
+    ]
+  },
+  "testimonial": {
+    "quote": "BestChoice absolutely crushed it… set it and watch it soar.",
+    "author": "Adedoyin Omotara",
+    "role": "Founder & Coach"
+  },
+  "cta": {
+    "title": "Ready to hand over the hashtags?",
+    "subtitle": "Book a free 20-minute strategy call… even if we never work together."
+  },
+  "footer": {
+    "tagline": "Clarity-driven socials for beauty, food, real-estate & personal brands.",
+    "phone": "+234 811 775 6100",
+    "email": "sunshinesocialss@gmail.com",
+    "instagram": "@thesunshinesocials"
+  }
+}

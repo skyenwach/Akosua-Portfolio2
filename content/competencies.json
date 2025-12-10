@@ -1,0 +1,29 @@
+{
+  "competencies": [
+    {
+      "title": "Paid Social & Campaign Management",
+      "description": "Strategic ad campaigns that maximize ROI and reach target audiences effectively.",
+      "icon": "📊"
+    },
+    {
+      "title": "Content Strategy & Editorial Planning",
+      "description": "Data-driven content calendars that engage and convert followers into customers.",
+      "icon": "📅"
+    },
+    {
+      "title": "Brand Messaging & Audience Engagement",
+      "description": "Authentic brand voice that resonates with your target demographic.",
+      "icon": "💬"
+    },
+    {
+      "title": "Creative Copywriting + Visual Storytelling",
+      "description": "Compelling narratives that capture attention and drive action.",
+      "icon": "✍️"
+    },
+    {
+      "title": "Analytics & Performance Optimisation",
+      "description": "Continuous improvement through data analysis and A/B testing.",
+      "icon": "📈"
+    }
+  ]
+}
